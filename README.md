@@ -23,9 +23,8 @@ I wanted to see what everyday conversation data could reveal about how people co
 
 | Command | What it does |
 |---|---|
-| `[!stats @user]` | Shows a member's top words and vocabulary range |
-| `[!repeats @user]` | Shows a member's most repeated words and phrases |
-| `[!leaderboard]` | Ranks members by vocabulary range |
+| `[!vocabstat @user]` | Shows a member's top words and vocabulary range |
+| `[!vocabRank]` | Ranks members by vocabulary range |
 | `[!serverstats]` | Shows the most used words across the server |
 | `[!help]` | Lists all commands |
 
