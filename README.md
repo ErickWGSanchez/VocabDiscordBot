@@ -15,7 +15,7 @@ I wanted to see what everyday conversation data could reveal about how people co
 - **Word usage stats:** each member's most frequently used words, with common filler words (stop words) filtered out
 - **Repeated words and phrases:** the words and short phrases a member repeats most
 - **Vocabulary range:** unique words used compared with total words, so members who write a lot don't automatically rank highest
-- **Speaking patterns:** [message length, activity by time of day, most active channels — keep only what the bot does]
+- **Speaking patterns:** [message length, activity by time of day, most active channels]
 - **Leaderboard:** ranks members in the server by vocabulary range
 - **Server-wide stats:** the server's most popular words overall
 
@@ -29,7 +29,7 @@ I wanted to see what everyday conversation data could reveal about how people co
 | `[!serverstats]` | Shows the most used words across the server |
 | `[!help]` | Lists all commands |
 
-<!-- Replace with the bot's actual command names and prefix (or slash commands) -->
+
 
 ## How it works
 
@@ -51,8 +51,6 @@ The leaderboard ranks members by vocabulary range:
 vocabulary range = unique words used / total words used
 ```
 
-[Explain any adjustment you made, for example a minimum word count before a member appears on the leaderboard, so a member with three messages doesn't rank first.]
-
 ## Tech stack
 
 - **Python** [version]
@@ -62,7 +60,7 @@ vocabulary range = unique words used / total words used
 - **[SQLite / DuckDB]** for storage & transformation
 
   Future Use
-- **[pandas / matplotlib]** for analysis or charts 
+- **[pandas / matplotlib]** for visual analysis or charts 
 
 ## Setup
 
@@ -82,7 +80,7 @@ vocabulary range = unique words used / total words used
 
 This bot reads message text in the channels it has access to.
 
-- It stores **word counts**, not full messages. [Confirm this is true; if it stores full messages, say so.]
+- It stores **word counts**, not full messages.
 - Only add it to servers where members know it's running.
 - The bot token is kept in a `.env` file, which is listed in `.gitignore` and never committed.
 
